@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aqeem — Offline Prayer Times, Salah Tracker &amp; Qibla</title>
+  <meta name="description" content="Aqeem (أقم) is a 100% offline, privacy-first Islamic prayer times, daily Salah tracking, Rawatib Sunnah checklist, Qibla, and Tasbih app in English, Arabic RTL, and French." />
+  <style>
+    :root {
+      --bg: #0c1528;
+      --surface: #13203b;
+      --surface-2: #192a4d;
+      --gold: #d8b981;
+      --gold-soft: rgba(216, 185, 129, 0.14);
+      --text: #f5f2ec;
+      --muted: #b6c2d9;
+      --border: rgba(216, 185, 129, 0.24);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: radial-gradient(circle at top right, #18294a 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 24px 20px 64px; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 0 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 1.2rem; }
+    .mark {
+      width: 40px; height: 40px; border-radius: 12px;
+      background: linear-gradient(135deg, #213763, #101c35);
+      border: 1px solid var(--gold);
+      display: grid; place-items: center;
+      color: var(--gold); font-size: 1.25rem; font-weight: 700;
+    }
+    nav { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; font-size: 0.95rem; }
+    .lang-btns { display: inline-flex; gap: 6px; margin-inline-start: 8px; }
+    .lang-btns button {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .lang-btns button.active {
+      background: var(--gold);
+      color: #0c1528;
+      border-color: var(--gold);
+    }
+    .hero { padding: 48px 0 32px; }
+    .badge {
+      display: inline-block;
+      background: var(--gold-soft);
+      color: var(--gold);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin: 0 0 16px; }
+    .lead { font-size: 1.1rem; color: var(--muted); max-width: 680px; margin: 0 0 28px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+    }
+    .btn.primary { background: var(--gold); color: #0c1528; border-color: var(--gold); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 32px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h3 { margin: 0 0 8px; color: var(--gold); font-size: 1.05rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    [data-lang] { display: none; }
+    html[lang="en"] [data-lang="en"],
+    html[lang="ar"] [data-lang="ar"],
+    html[lang="fr"] [data-lang="fr"] { display: block; }
+    html[lang="en"] span[data-lang="en"],
+    html[lang="ar"] span[data-lang="ar"],
+    html[lang="fr"] span[data-lang="fr"] { display: inline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="mark">أ</div>
+        <span><span data-lang="en">Aqeem</span><span data-lang="ar">أقم</span><span data-lang="fr">Aqeem</span></span>
+      </div>
+      <nav>
+        <a href="privacy-policy.html"><span data-lang="en">Privacy Policy</span><span data-lang="ar">الخصوصية</span><span data-lang="fr">Confidentialité</span></a>
+        <a href="support.html"><span data-lang="en">Support</span><span data-lang="ar">الدعم</span><span data-lang="fr">Assistance</span></a>
+        <div class="lang-btns" role="group" aria-label="Language">
+          <button type="button" data-set-lang="en" class="active">EN</button>
+          <button type="button" data-set-lang="ar">العربية</button>
+          <button type="button" data-set-lang="fr">FR</button>
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero" data-lang="en">
+      <div class="badge">v4.6.0 • 100% Offline • Zero Ads &amp; Trackers</div>
+      <h1>Your prayers, private and on time.</h1>
+      <p class="lead">Aqeem calculates accurate prayer times on-device, helps you log daily Salah and Rawatib Sunnah prayers, points to the Qibla, and keeps your Dhikr and reminders completely under your control — with no accounts, no ads, and no tracking.</p>
+      <div class="actions">
+        <a class="btn primary" href="privacy-policy.html">Read Privacy Guarantee</a>
+        <a class="btn" href="support.html">Help &amp; Support</a>
+      </div>
+      <div class="grid">
+        <div class="card"><h3>On-Device Prayer Times</h3><p>Accurate calculation methods, automatic location detection, manual city selection, and customizable per-prayer reminders.</p></div>
+        <div class="card"><h3>Salah &amp; Rawatib Sunnah</h3><p>Track all 5 obligatory prayers, Qada balance, and structured Confirmed &amp; Non-Confirmed Sunnah prayers with automatic Friday Jumu'ah switching.</p></div>
+        <div class="card"><h3>Always-Arabic Dhikr</h3><p>Digital Tasbih, authentic Adhkar collections, custom Arabic presets, and optional Android floating bubble &amp; home-screen widgets.</p></div>
+        <div class="card"><h3>Strictly Private</h3><p>Your location, prayer history, and settings stay solely on your device. Export or delete your data anytime via JSON or CSV.</p></div>
+      </div>
+    </section>
+
+    <section class="hero" data-lang="ar">
+      <div class="badge">الإصدار ٤٫٦٫٠ • دون إنترنت • بلا إعلانات أو تتبع</div>
+      <h1>صلواتك بخصوصية تامة وفي وقتها.</h1>
+      <p class="lead">يحسب تطبيق أقم مواقيت الصلاة بدقة داخل جهازك، ويساعدك على متابعة الصلوات الخمس والسنن الرواتب والوتر، واتجاه القبلة، والأذكار والتذكيرات — بدون حسابات أو إعلانات أو أي تتبع.</p>
+      <div class="actions">
+        <a class="btn primary" href="privacy-policy.html">سياسة الخصوصية</a>
+        <a class="btn" href="support.html">الدعم والمساعدة</a>
+      </div>
+      <div class="grid">
+        <div class="card"><h3>مواقيت صلاة محلية</h3><p>طرق حساب متعددة وتحديد تلقائي أو يدوي للمدينة وتذكيرات مخصصة لكل صلاة دون الحاجة إلى إنترنت.</p></div>
+        <div class="card"><h3>متابعة الفرائض والسنن</h3><p>سجل يومي للصلوات الخمس والقضاء، وقائمة منظمة للسنن المؤكدة وغير المؤكدة مع التبديل التلقائي لسنن الجمعة.</p></div>
+        <div class="card"><h3>أذكار عربية دائماً</h3><p>مسبحة رقمية، أذكار الصباح والمساء وبعد الصلاة والنوم، وإمكانية إضافة أذكار مخصصة مع أدوات الشاشة الرئيسية والفقاعة العائمة على أندرويد.</p></div>
+        <div class="card"><h3>خصوصية كاملة</h3><p>موقعك وسجلاتك وإعداداتك تبقى على جهازك فقط، ويمكنك تصديرها أو مسحها في أي وقت بصيغة JSON أو CSV.</p></div>
+      </div>
+    </section>
+
+    <section class="hero" data-lang="fr">
+      <div class="badge">v4.6.0 • 100 % hors ligne • Sans pub ni suivi</div>
+      <h1>Vos prières, privées et à l'heure.</h1>
+      <p class="lead">Aqeem calcule les horaires de prière directement sur votre appareil, suit vos prières obligatoires et Sunnas Rawatib, indique la Qibla et gère vos rappels et votre Dhikr — sans compte, sans publicité et sans suivi.</p>
+      <div class="actions">
+        <a class="btn primary" href="privacy-policy.html">Politique de confidentialité</a>
+        <a class="btn" href="support.html">Aide et assistance</a>
+      </div>
+      <div class="grid">
+        <div class="card"><h3>Horaires hors ligne</h3><p>Méthodes de calcul reconnues, détection locale ou ville manuelle et rappels personnalisés par prière.</p></div>
+        <div class="card"><h3>Suivi Salah &amp; Rawatib</h3><p>Suivez les 5 prières quotidiennes, le solde Qada et les Sunnas confirmées ou recommandées avec bascule automatique Jumu'ah le vendredi.</p></div>
+        <div class="card"><h3>Dhikr toujours en arabe</h3><p>Tasbih numérique, Adhkar authentiques, dhikr personnalisés, ainsi que widgets et bulle flottante sur Android.</p></div>
+        <div class="card"><h3>Confidentialité totale</h3><p>Votre position, votre historique et vos réglages restent sur votre appareil et sont exportables en JSON ou CSV.</p></div>
+      </div>
+    </section>
+
+    <footer>
+      <span>Aqeem (app.aqeem.prayers)</span>
+      <span><a href="privacy-policy.html">Privacy</a> · <a href="support.html">Support</a></span>
+    </footer>
+  </div>
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var btns = document.querySelectorAll('[data-set-lang]');
+      function setLang(lang) {
+        html.lang = lang;
+        html.dir = lang === 'ar' ? 'rtl' : 'ltr';
+        btns.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-set-lang') === lang); });
+      }
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () { setLang(b.getAttribute('data-set-lang')); });
+      });
+    })();
+  </script>
+</body>
+</html>

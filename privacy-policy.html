@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Aqeem</title>
+  <style>
+    :root {
+      --bg: #0c1528;
+      --surface: #13203b;
+      --gold: #d8b981;
+      --text: #f5f2ec;
+      --muted: #b6c2d9;
+      --border: rgba(216, 185, 129, 0.24);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 24px 20px 64px; }
+    header {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 14px; padding: 14px 0 24px; border-bottom: 1px solid var(--border);
+    }
+    .brand { font-weight: 800; color: var(--gold); font-size: 1.15rem; }
+    nav { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+    .lang-btns { display: inline-flex; gap: 6px; }
+    .lang-btns button {
+      background: var(--surface); color: var(--muted); border: 1px solid var(--border);
+      border-radius: 999px; padding: 5px 11px; font-size: 0.82rem; font-weight: 700; cursor: pointer;
+    }
+    .lang-btns button.active { background: var(--gold); color: #0c1528; border-color: var(--gold); }
+    main { margin-top: 28px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+    h1 { margin-top: 0; font-size: 1.85rem; }
+    h2 { color: var(--gold); font-size: 1.15rem; margin-top: 26px; }
+    p, li { color: var(--muted); }
+    ul { padding-inline-start: 22px; }
+    .updated { font-size: 0.88rem; color: var(--gold); margin-top: -8px; }
+    [data-lang] { display: none; }
+    html[lang="en"] [data-lang="en"],
+    html[lang="ar"] [data-lang="ar"],
+    html[lang="fr"] [data-lang="fr"] { display: block; }
+    html[lang="en"] span[data-lang="en"],
+    html[lang="ar"] span[data-lang="ar"],
+    html[lang="fr"] span[data-lang="fr"] { display: inline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html"><span data-lang="en">← Aqeem</span><span data-lang="ar">→ أقم</span><span data-lang="fr">← Aqeem</span></a>
+      <nav>
+        <a href="support.html"><span data-lang="en">Support</span><span data-lang="ar">الدعم</span><span data-lang="fr">Assistance</span></a>
+        <div class="lang-btns" role="group" aria-label="Language">
+          <button type="button" data-set-lang="en" class="active">EN</button>
+          <button type="button" data-set-lang="ar">العربية</button>
+          <button type="button" data-set-lang="fr">FR</button>
+        </div>
+      </nav>
+    </header>
+
+    <main data-lang="en">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Effective date: December 26, 2026 • App ID: app.aqeem.prayers • Version 4.6.0</p>
+      <h2>Summary: Data Not Collected</h2>
+      <p>Aqeem is built to work 100% offline. We do not collect, transmit, rent, sell, or share any personal data. The app contains zero advertising SDKs, zero analytics, zero crash-reporting trackers, and no developer-operated servers.</p>
+      <h2>Location Information</h2>
+      <p>If you choose to tap GPS detection, Aqeem reads your approximate or precise location strictly on your device to calculate local prayer times and Qibla direction. You may also select a city manually without granting location permission. Coordinates never leave your device.</p>
+      <h2>Local Storage &amp; Backups</h2>
+      <p>Your settings, prayer logs, Sunnah checklist, Dhikr counts, custom zikr presets, and bookmarks are stored solely on your device. You can export your data (JSON or CSV) or clear history/reset settings anytime inside the app.</p>
+      <p>On Android, scoped backup rules include only your user preferences and prayer log store (<code>FlutterSharedPreferences.xml</code>) and exclude device-specific runtime/alarm/DND/widget stores. Uninstalling the app removes all local data from the device.</p>
+      <h2>Optional Permissions</h2>
+      <ul>
+        <li><strong>Notifications &amp; Exact Alarms (Android):</strong> Deliver prayer reminders, check-ins, and optional Fajr alarms.</li>
+        <li><strong>Location (While Using App):</strong> On-device prayer time and Qibla calculation only.</li>
+        <li><strong>Do Not Disturb Access (Android, optional):</strong> Used only if you enable Prayer DND Bypass or Auto DND during prayer.</li>
+        <li><strong>Display Over Other Apps (Android, optional):</strong> Used only if you enable the Floating Tasbeeh bubble.</li>
+        <li><strong>Full-Screen Intent / Media Playback Service (Android, optional):</strong> Used only for the opt-in Fajr wake-up alarm screen and audio.</li>
+      </ul>
+      <h2>Children's Privacy</h2>
+      <p>Aqeem does not collect any data from anyone, including children under 13.</p>
+      <h2>Contact</h2>
+      <p>For privacy questions, visit our <a href="support.html">Support page</a>.</p>
+    </main>
+
+    <main data-lang="ar">
+      <h1>سياسة الخصوصية</h1>
+      <p class="updated">تاريخ السريان: ٢٦ ديسمبر ٢٠٢٦ • المعرّف: app.aqeem.prayers • الإصدار ٤٫٦٫٠</p>
+      <h2>الخلاصة: لا نجمع أي بيانات</h2>
+      <p>تطبيق أقم مصمم ليعمل بالكامل دون إنترنت. نحن لا نجمع أو نرسل أو نبيع أو نشارك أي بيانات شخصية. لا يحتوي التطبيق على أي إعلانات أو أدوات تحليلات أو تتبع أو خوادم خاصة بالمطور.</p>
+      <h2>الموقع الجغرافي</h2>
+      <p>عند تفعيل التحديد التلقائي للموقع، يستخدم التطبيق موقعك داخل جهازك فقط لحساب مواقيت الصلاة واتجاه القبلة. يمكنك أيضاً اختيار المدينة يدوياً دون منح إذن الموقع، ولا تُغادر إحداثياتك جهازك أبداً.</p>
+      <h2>التخزين المحلي والنسخ الاحتياطي</h2>
+      <p>تُحفظ الإعدادات وسجلات الصلاة والسنن والتسبيح والأذكار المخصصة والعلامات المرجعية محلياً على جهازك فقط. يمكنك تصدير بياناتك (JSON أو CSV) أو مسحها في أي وقت من داخل التطبيق.</p>
+      <p>على أندرويد، تشمل قواعد النسخ الاحتياطي ملف تفضيلات وسجلات المستخدم فقط (<code>FlutterSharedPreferences.xml</code>) وتستبعد ملفات المنبهات والحالة المؤقتة للودجت وعدم الإزعاج.</p>
+      <h2>الأذونات الاختيارية</h2>
+      <ul>
+        <li><strong>الإشعارات والمنبهات الدقيقة (أندرويد):</strong> لتسليم تذكيرات الصلاة ومنبّه الفجر.</li>
+        <li><strong>الموقع أثناء استخدام التطبيق:</strong> لحساب المواقيت واتجاه القبلة محلياً فقط.</li>
+        <li><strong>الوصول إلى عدم الإزعاج (أندرويد، اختياري):</strong> يُستخدم فقط عند تفعيل تجاوز عدم الإزعاج أو الكتم التلقائي وقت الصلاة.</li>
+        <li><strong>العرض فوق التطبيقات (أندرويد، اختياري):</strong> يُستخدم فقط عند تفعيل المسبحة العائمة.</li>
+        <li><strong>ملء الشاشة وتشغيل الصوت في الخلفية (أندرويد، اختياري):</strong> يُستخدم فقط لمنبّه الفجر الاختياري.</li>
+      </ul>
+      <h2>خصوصية الأطفال</h2>
+      <p>لا يجمع تطبيق أقم أي بيانات من أي مستخدم بما في ذلك الأطفال دون سن ١٣ عاماً.</p>
+      <h2>التواصل</h2>
+      <p>للاستفسارات المتعلقة بالخصوصية، يُرجى زيارة <a href="support.html">صفحة الدعم</a>.</p>
+    </main>
+
+    <main data-lang="fr">
+      <h1>Politique de confidentialité</h1>
+      <p class="updated">Date d'effet : 26 décembre 2026 • ID : app.aqeem.prayers • Version 4.6.0</p>
+      <h2>Résumé : aucune donnée collectée</h2>
+      <p>Aqeem fonctionne à 100 % hors ligne. Nous ne collectons, ne transmettons, ne vendons ni ne partageons aucune donnée personnelle. L'application ne contient aucune publicité, aucun outil d'analyse, aucun traceur et aucun serveur externe.</p>
+      <h2>Données de localisation</h2>
+      <p>Lorsque vous utilisez la détection GPS, Aqeem lit votre position uniquement sur votre appareil pour calculer les horaires de prière et la direction de la Qibla. Vous pouvez choisir une ville manuellement sans autoriser la localisation. Vos coordonnées ne quittent jamais votre appareil.</p>
+      <h2>Stockage local et sauvegardes</h2>
+      <p>Vos réglages, journaux de prière, Sunnas, compteurs de Dhikr, rappels personnalisés et favoris sont stockés localement. Vous pouvez les exporter (JSON ou CSV) ou les effacer à tout moment dans l'application.</p>
+      <p>Sur Android, les règles de sauvegarde limitent la sauvegarde à <code>FlutterSharedPreferences.xml</code> et excluent les fichiers temporaires d'alarmes, Ne pas déranger et widgets.</p>
+      <h2>Autorisations facultatives</h2>
+      <ul>
+        <li><strong>Notifications et alarmes exactes (Android) :</strong> envoi des rappels de prière et du réveil Fajr optionnel.</li>
+        <li><strong>Localisation (en cours d'utilisation) :</strong> calcul local des horaires et de la Qibla uniquement.</li>
+        <li><strong>Ne pas déranger (Android, facultatif) :</strong> utilisé uniquement si vous activez le mode auto pendant la prière ou le contournement DND.</li>
+        <li><strong>Superposition d'écran (Android, facultatif) :</strong> utilisé uniquement pour la bulle Tasbih flottante.</li>
+        <li><strong>Plein écran et audio (Android, facultatif) :</strong> utilisé uniquement pour l'alarme de réveil Fajr optionnelle.</li>
+      </ul>
+      <h2>Confidentialité des enfants</h2>
+      <p>Aqeem ne collecte aucune donnée, y compris concernant les enfants de moins de 13 ans.</p>
+      <h2>Contact</h2>
+      <p>Pour toute question relative à la confidentialité, consultez la <a href="support.html">page d'assistance</a>.</p>
+    </main>
+  </div>
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var btns = document.querySelectorAll('[data-set-lang]');
+      function setLang(lang) {
+        html.lang = lang;
+        html.dir = lang === 'ar' ? 'rtl' : 'ltr';
+        btns.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-set-lang') === lang); });
+      }
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () { setLang(b.getAttribute('data-set-lang')); });
+      });
+    })();
+  </script>
+</body>
+</html>
